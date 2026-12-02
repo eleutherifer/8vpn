@@ -72,7 +72,7 @@ Ports: SOCKS5 `1819` (configurable), Tor `1820`, Psiphon `1821`, optional HTTP `
 
 | Component | Role | Link | License |
 |---|---|---|---|
-| **Aether** (CluvexStudio) | Core engine used for every route | <https://github.com/CluvexStudio/Aether> | AGPL-3.0 |
+| **Aether** (CluvexStudio) | Core engine used for every route | <https://github.com/eleutherifer/Aether> | AGPL-3.0 |
 | **sing-box** (libbox) | Default TUN engine (gVisor stack) | <https://github.com/SagerNet/sing-box> | GPL-3.0 with extra terms |
 | **Psiphon** (psiphon-tunnel-core) | Censorship circumvention route | <https://github.com/Psiphon-Labs/psiphon-tunnel-core> | GPL-3.0 |
 | **Tor** | Onion routing route | <https://www.torproject.org> | BSD-3-Clause |
@@ -161,7 +161,7 @@ Ports: SOCKS5 `1819` (configurable), Tor `1820`, Psiphon `1821`, optional HTTP `
 
 | مولفه | نقش | لینک | مجوز |
 |---|---|---|---|
-| **Aether** (CluvexStudio) | هسته‌ی اصلی برای همه‌ی مسیرها | <https://github.com/CluvexStudio/Aether> | AGPL-3.0 |
+| **Aether** (CluvexStudio) | هسته‌ی اصلی برای همه‌ی مسیرها | <https://github.com/eleutherifer/Aether> | AGPL-3.0 |
 | **sing-box** (libbox) | موتور پیش‌فرض TUN (با استک gVisor) | <https://github.com/SagerNet/sing-box> | GPL-3.0 با شروط اضافه |
 | **Psiphon** (psiphon-tunnel-core) | مسیر عبور از فیلترینگ | <https://github.com/Psiphon-Labs/psiphon-tunnel-core> | GPL-3.0 |
 | **Tor** | مسیر روتینگ پیازی | <https://www.torproject.org> | BSD-3-Clause |
