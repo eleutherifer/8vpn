@@ -169,7 +169,7 @@ fun AboutScreen(back: () -> Unit) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text(stringResource(R.string.license_title), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = c.primary)
                     Text(stringResource(R.string.license_text), style = MaterialTheme.typography.bodyMedium, color = c.onSurfaceVariant)
-                    Text("github.com/CluvexStudio/Aether\ngithub.com/heiher/hev-socks5-tunnel", fontFamily = FontFamily.Monospace, fontSize = 12.sp, color = c.onSurfaceVariant)
+                    Text("github.com/eleutherifer/Aether\ngithub.com/heiher/hev-socks5-tunnel", fontFamily = FontFamily.Monospace, fontSize = 12.sp, color = c.onSurfaceVariant)
                 }
             }
             Spacer(Modifier.height(24.dp))
