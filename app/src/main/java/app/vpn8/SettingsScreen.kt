@@ -162,7 +162,7 @@ fun SettingsScreen(
                 }
                 Field(stringResource(R.string.noize)) {
                     Chips(
-                        listOf("default" to stringResource(R.string.noize_default)) + listOf("off", "light", "firewall", "balanced", "gfw", "aggressive").map { it to it },
+                        listOf("default" to stringResource(R.string.noize_default)) + listOf("off", "light", "firewall", "balanced", "gfw", "aggressive", "quiccdnjscloudflarecom").map { it to it },
                         s.noize
                     ) { v -> up { it.copy(noize = v) } }
                 }

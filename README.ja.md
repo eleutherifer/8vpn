@@ -72,7 +72,7 @@ Proxy-only:  apps -> SOCKS5 127.0.0.1:1819 (or HTTP 127.0.0.1:1822) -> Aether / 
 
 | コンポーネント | 役割 | リンク | ライセンス |
 |---|---|---|---|
-| **Aether** (CluvexStudio) | すべてのルートで使われるコアエンジン | <https://github.com/CluvexStudio/Aether> | AGPL-3.0 |
+| **Aether** (CluvexStudio) | すべてのルートで使われるコアエンジン | <https://github.com/eleutherifer/Aether> | AGPL-3.0 |
 | **sing-box** (libbox) | デフォルトの TUN エンジン（gVisor スタック） | <https://github.com/SagerNet/sing-box> | GPL-3.0（追加条項あり） |
 | **Psiphon** (psiphon-tunnel-core) | 検閲回避ルート | <https://github.com/Psiphon-Labs/psiphon-tunnel-core> | GPL-3.0 |
 | **Tor** | オニオンルーティングのルート | <https://www.torproject.org> | BSD-3-Clause |
